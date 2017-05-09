@@ -59,4 +59,4 @@ Change to the directory where you want to clone the Joe2Music project. The pi us
 ```
 git clone https://github.com/jravey7/Joe2Music.git
 ```
-Then change into the project directory: `cd Joe2Music`
+Then change into the project directory: `cd Joe2Music` and run `ls` to make sure all the files are there. From this directory you can run `./sound_test.sh` to test your speaker output.
