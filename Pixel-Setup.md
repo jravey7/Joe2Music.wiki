@@ -51,7 +51,7 @@ sudo apt-get install mopidy
 ## Install Mopidy extensions
 Install the Spotify extension. In a terminal run the command `sudo apt-get install mopidy-spotify` 
 <br> <br>
-Install the Moped extension. In a terminal run the command `pip install mopidy-moped`. Moped gives you GUI access through a web browser to browse and stream songs from Spotify to your RPi. 
+Install the Moped extension. In a terminal run the command `sudo pip install mopidy-moped`. Moped gives you GUI access through a web browser to browse and stream songs from Spotify to your RPi. 
 <br><br>
 Optional extensions:
 <br>
