@@ -33,7 +33,9 @@ Mopidy is the backend tool that we use to connect to Spotify and stream music. Y
 You can find the setup at <https://docs.mopidy.com/en/latest/installation/debian/> for Debian/Raspbian based OSes. The instructions are also given below for convenience. Open a terminal on your RPi and follow the steps below.
 
 1. Add the archive’s GPG key:
-`wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -`
+```
+wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -
+```
 
 2. Add the APT repo to your package sources (all one command):
 ```
