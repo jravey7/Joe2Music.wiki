@@ -17,6 +17,8 @@ To change your Domain Name:
 2. At the bottom of the file append these two lines:<br>
 <br>interface wlan0
 <br>hostname Joe2Music
+<br><br>
+<tab> Save and close the file.
 
 ## Setup Mopidy
 
