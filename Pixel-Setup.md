@@ -32,7 +32,7 @@ Mopidy is the backend tool that we use to connect to Spotify and stream music. Y
 
 You can find the setup at <https://docs.mopidy.com/en/latest/installation/debian/> for Debian/Raspbian based OSes. The instructions are also given below for convenience. Open a terminal on your RPi and follow the steps below.
 
-1. Add the archive’s GPG key:
+1. Add the archive’s GPG key (all one command):
 ```
 wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -
 ```
@@ -42,11 +42,15 @@ wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -
 sudo wget -q -O /etc/apt/sources.list.d/mopidy.list https://apt.mopidy.com/jessie.list
 ```
 
-3. Install Mopidy and all dependencies:
+3. Install Mopidy and all dependencies (two commands):
 ```
 sudo apt-get update
 sudo apt-get install mopidy
 ```
 
+## Install Mopidy extensions
+Install the Spotify extension. In a terminal run the command `sudo apt-get install mopidy-spotify` <br>
+Install the Moped extension. In a terminal run the command `sudo apt-get install mopidy-moped`. Moped gives you access 
+Install the Spotify extension. In a terminal run the command `sudo apt-get install mopidy-spotify`
 
 
