@@ -14,11 +14,18 @@ To change your Domain Name:
 1. Open a terminal (ctrl+alt+t). Use nano, or another editor to edit the DHCP configuration. <br>
 <tab>`sudo nano /etc/dhcpcd.conf`
 
-2. At the bottom of the file append these two lines:<br>
+2. At the bottom of the file append these two lines:
 <br>interface wlan0
 <br>hostname Joe2Music
 <br><br>
 <tab> Save and close the file.
+
+3. Also change the hostname through the RPi configuration settings. In your terminal run the command:
+<br> `sudo raspi-config`<br>
+Select "2 Hostname" and change the hostname to "Joe2Music". Then select \<Finish\> and reboot.
+
+4. To make sure the hostname is working, try to SSH to your RPi (over WiFi) using: `ssh pi@Joe2Music` <br>
+If you are able to gain access to the RPi then it's working.
 
 ## Setup Mopidy
 
