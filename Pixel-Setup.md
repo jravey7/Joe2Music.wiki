@@ -1,0 +1,23 @@
+# Pixel Setup
+
+This page serves to give installation details of the GUI desktop version of Joe2Music. Steps are given below.
+
+## Install Raspbian Jessie with Pixel
+
+First you need to get <strong> Raspbian Jessie with the Pixel desktop </strong> up and running on your Raspberry Pi (RPi). Here is a link to the image download [Jessie Downloads](https://www.raspberrypi.org/downloads/raspbian/). Unzip the Jessie image download and use [Win32 Disk Imager](https://sourceforge.net/projects/win32diskimager/) or another disk writer tool to write the image to a microSD card. [Use this link if you don't know how to do this.](https://www.cnet.com/how-to/install-raspbian-on-a-raspberry-pi-without-noobs/)
+
+## Setup DHCP Domain Name
+Once you've booted to the Pixel desktop on your RPi you should setup up a domain name for connecting to the RPi externally. You could do this with a static IP address, but it's easier and more efficient to use a domain name which will prevent conflicting IP addresses and allow your router to assign your RPi a dynamic IP. It's also easier to remember a name like google or facebook versus a series of 4 numbers.
+
+To change your Domain Name:
+
+1. Open a terminal (ctrl+alt+t). Use nano, or another editor to edit the DHCP configuration. <br>
+<tab>`sudo nano /etc/dhcpcd.conf`
+
+2. At the bottom of the file append these two lines:<br>
+<br>interface wlan0
+<br>hostname Joe2Music
+
+## Setup Mopidy
+
+
