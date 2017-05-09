@@ -28,5 +28,6 @@ Select "2 Hostname" and change the hostname to "Joe2Music". Then select \<Finish
 If you are able to gain access to the RPi then it's working.
 
 ## Setup Mopidy
+Mopidy is the backend tool that we use to connect to Spotify and stream music. You can read about it at <mopidy.com>.
 
 
