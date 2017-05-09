@@ -74,4 +74,4 @@ sudo cp /home/pi/Joe2Music/mopidy.conf /etc/mopidy/mopidy.conf
 ## Test it all
 Run the command `mopidy` in an RPi terminal. Then open up a web browser and go to `http://joe2music.local:6680/moped`. You should now have GUI access to the Mopidy RPi server and be able to stream music through Spotify.
 
-If you can't get the DHCP domain name use `http://<ip address>:6680/moped`.
+If you can't get the DHCP domain name use `http://<RPI's ip address>:6680/moped`.
