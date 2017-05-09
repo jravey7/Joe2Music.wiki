@@ -28,6 +28,23 @@ Select "2 Hostname" and change the hostname to "Joe2Music". Then select \<Finish
 If you are able to gain access to the RPi then it's working.
 
 ## Setup Mopidy
-Mopidy is the backend tool that we use to connect to Spotify and stream music. You can read about it at <mopidy.com>.
+Mopidy is the backend tool that we use to connect to Spotify and stream music. You can read about it at <mopidy.com>. You will install various extensions for Mopidy such as mopidy-spotify and mopidy-moped to use Mopidy with Spotify and gain web browser / GUI access to browsing and playing songs.
+
+You can find the setup at <https://docs.mopidy.com/en/latest/installation/debian/> for Debian/Raspbian based OSes. The instructions are also given below for convenience. Open a terminal on your RPi and follow the steps below.
+
+1. Add the archive’s GPG key:
+`wget -q -O - https://apt.mopidy.com/mopidy.gpg | sudo apt-key add -`
+
+2. Add the APT repo to your package sources (all one command):
+```
+sudo wget -q -O /etc/apt/sources.list.d/mopidy.list https://apt.mopidy.com/jessie.list
+```
+
+3. Install Mopidy and all dependencies:
+```
+sudo apt-get update
+sudo apt-get install mopidy
+```
+
 
 
